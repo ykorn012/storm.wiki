@@ -18,7 +18,7 @@ supervisor.slots.ports:
     - 6703
 
     2) Use PROGRA~1 instead of Program files in System variables' path.
-       JAVA_HOME = C:\Progra~1\Java\jdk1.8.0_152
+       : JAVA_HOME = C:\Progra~1\Java\jdk1.8.0_152
     3) 환경변수 : CLASSPATH = %JAVA_HOME%\lib
                  STORM_HOME = D:\SWTools\storm\apache-storm-1.2.2
                  ZOOKEEPER_HOME = D:\SWTools\zookeeper\zookeeper-3.4.11
