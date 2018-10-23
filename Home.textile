@@ -24,4 +24,5 @@ supervisor.slots.ports:
        - ZOOKEEPER_HOME = D:\SWTools\zookeeper\zookeeper-3.4.11
        - PATH = %STORM_HOME%\bin, %JAVA_HOME%\bin
        - JRE_HOME = C:\Program Files\Java\jre1.8.0_181
-     4) http://localhost:8080 페이지 확인
+     4) storm nimbus, storm supervisor, storm ui 명령어 수행
+     5) http://localhost:8080 페이지 확인
