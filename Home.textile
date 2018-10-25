@@ -26,3 +26,18 @@ supervisor.slots.ports:
        - JRE_HOME = C:\Program Files\Java\jre1.8.0_181
      4) storm nimbus, storm supervisor, storm ui 명령어 수행
      5) http://localhost:8080 페이지 확인
+
+storm jar storm-starter-1.2.2.jar org.apache.storm.starter.ExclamationTopology
+
+http://storm.apache.org/releases/1.1.2/Creating-a-new-Storm-project.html
+
+https://blog.silentsoft.org/archives/21 Maven 빌드 할 때 PKIX path building failed 해결 방법
+
+storm jar storm-starter-1.2.2.jar org.apache.storm.starter.WordCountTopology wordcount
+
+출처: http://knight76.tistory.com/entry/apache-storm-101-설치-및-테스트 [김용환 블로그(2004-2018)]
+
+https://github.com/Azure-Samples/hdinsight-java-storm-wordcount/issues/3
+
+https://ksy3241blog.wordpress.com/category/%EC%8A%A4%ED%86%B0/
+https://docs.hortonworks.com/HDPDocuments/HDP2/HDP-2.6.4/bk_storm-component-guide/content/ch_storm-deploy-topologies.html
