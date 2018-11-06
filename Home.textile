@@ -29,6 +29,8 @@ supervisor.slots.ports:
 
 storm jar storm-starter-1.2.2.jar org.apache.storm.starter.ExclamationTopology
 
+storm kill, storm list, storm jar
+
 http://storm.apache.org/releases/1.1.2/Creating-a-new-Storm-project.html
 
 https://blog.silentsoft.org/archives/21 Maven 빌드 할 때 PKIX path building failed 해결 방법
